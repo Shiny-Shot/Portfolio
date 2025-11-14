@@ -1,0 +1,520 @@
+<!--<!DOCTYPE html>-->
+<!--<html lang="en">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <title>Portfolio</title>-->
+<!--    <link rel="stylesheet" href="style.css">-->
+
+<!--</head>-->
+<!--<body>-->
+<!--<div id="header">-->
+<!--<div class="container">-->
+<!--    <nav>-->
+<!--        <img-->
+<!--        src="images/logo.png"-->
+<!--        class="logo"-->
+<!--        />-->
+<!--        <ul>-->
+<!--            <li>-->
+<!--                <a href="#">-->
+<!--                    Home-->
+<!--                </a>-->
+<!--                <a href="#">-->
+<!--                    About-->
+<!--                </a>-->
+<!--                <a href="#">-->
+<!--                    Services-->
+<!--                </a>-->
+<!--                <a href="#">-->
+<!--                    Portfolio-->
+<!--                </a>-->
+<!--                <a href="#">-->
+<!--                    Contact-->
+<!--                </a>-->
+<!--            </li>-->
+<!--        </ul>-->
+<!--    </nav>-->
+
+<!--    <div class="header-text">-->
+<!--        <p>-->
+<!--            UI/UX Designer-->
+<!--        </p>-->
+<!--        <h1>-->
+<!--            Hi, I am-->
+<!--            <span>Pawan Gupta</span>-->
+
+<!--        </h1>-->
+<!--    </div>-->
+
+<!--</div>-->
+<!--</div>-->
+
+<!--&lt;!&ndash; -&#45;&#45;About &#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&ndash;&gt;-->
+
+<!--<div id="about">-->
+<!--    <div class="container">-->
+<!--        <div class="row">-->
+<!--            <div class="about-col-1">-->
+<!--                <img-->
+<!--                src="images/user.png"-->
+<!--                />-->
+<!--            </div>-->
+<!--            <div class="about-col-2">-->
+<!--<h1 class="sub-title">-->
+<!--    About Me-->
+<!--</h1>-->
+<!--                <p>-->
+<!--                    lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem32-->
+<!--                    lorem ipsum lorem ipsum lorem ipsum-->
+<!--                </p>-->
+<!--                <div class="tab-titles">-->
+<!--                    <p class="tab-links active-link" onclick="openTab('skills')">Skills</p>-->
+<!--&lt;!&ndash;                    <p class="tab-links">Experience</p>&ndash;&gt;-->
+<!--                    <p class="tab-links" onclick="openTab('education')">Education</p>-->
+
+<!--                </div>-->
+
+<!--&lt;!&ndash;                skills section  &ndash;&gt;-->
+<!--                <div class="tab-contents active-tab" id="skills">-->
+<!--                    <ul>-->
+
+<!--                        <li>-->
+<!--                            <span>UI/UX</span>-->
+<!--                            <br>-->
+<!--                            Designing Web interfaces-->
+<!--                        </li>-->
+<!--                        <li>-->
+<!--                            <span>Web Development</span>-->
+<!--                            <br>-->
+<!--                            Building Web apps-->
+<!--                        </li>-->
+<!--                    </ul>-->
+<!--                </div>-->
+
+
+<!--&lt;!&ndash;  experience section &ndash;&gt;-->
+<!--&lt;!&ndash;                <div class="tab-contents">&ndash;&gt;-->
+<!--&lt;!&ndash;                    <ul>&ndash;&gt;-->
+
+<!--&lt;!&ndash;                        <li>&ndash;&gt;-->
+<!--&lt;!&ndash;                            <span></span>&ndash;&gt;-->
+<!--&lt;!&ndash;                            <br>&ndash;&gt;-->
+<!--&lt;!&ndash;                            Designing Web interfaces&ndash;&gt;-->
+<!--&lt;!&ndash;                        </li>&ndash;&gt;-->
+<!--&lt;!&ndash;                        <li>&ndash;&gt;-->
+<!--&lt;!&ndash;                            <span>Web Development</span>&ndash;&gt;-->
+<!--&lt;!&ndash;                            <br>&ndash;&gt;-->
+<!--&lt;!&ndash;                            Building Web apps&ndash;&gt;-->
+<!--&lt;!&ndash;                        </li>&ndash;&gt;-->
+<!--&lt;!&ndash;                    </ul>&ndash;&gt;-->
+<!--&lt;!&ndash;                </div>&ndash;&gt;-->
+
+<!--&lt;!&ndash; Education   &ndash;&gt;-->
+
+<!--                <div class="tab-contents " id="education">-->
+<!--                    <ul>-->
+<!--                        <li>-->
+<!--                            <span>10th</span>-->
+<!--                            <p>2018–2019</p>-->
+<!--                            <br>-->
+<!--                            <strong>Swami Vivekanand Children Public School</strong>, Pipliya, Jhalawar, Rajasthan-->
+<!--                            <br>-->
+<!--                            Rajasthan Board of Secondary Education-->
+<!--                            <br>-->
+<!--                            <span class="percentage">(93.33%)</span>-->
+<!--                        </li>-->
+
+<!--                        <li>-->
+<!--                            <span>12th</span>-->
+<!--                            <p>2020–2021</p>-->
+<!--                            <br>-->
+<!--                            <strong>Swami Teonram Public School</strong>, Kota, Rajasthan-->
+<!--                            <br>-->
+<!--                            Rajasthan Board of Secondary Education-->
+<!--                            <br>-->
+<!--                            <span class="percentage">(96.7%)</span>-->
+<!--                        </li>-->
+<!--                        <li>-->
+<!--                            <span>Under Graduation</span>-->
+<!--                            <p>2022–2026</p>-->
+<!--                            <br>-->
+<!--                            <strong>Motilal Nehru National Institute Of Technology</strong>, Allahabad, Uttar Pradesh-->
+<!--                            <br>-->
+<!--                            B.Tech in  Computer Science and Engineering-->
+<!--                            <br>-->
+<!--                            <span class="percentage">(96.7%)</span>-->
+<!--                        </li>-->
+<!--                    </ul>-->
+<!--                </div>-->
+
+
+<!--            </div>-->
+<!--        </div>-->
+<!--    </div>-->
+<!--</div>-->
+
+<!--&lt;!&ndash;srvices   &ndash;&gt;-->
+
+<!--<div id="services">-->
+<!--    <div class="container">-->
+<!--        <h1 class="sub-title">-->
+<!--            My Services-->
+<!--        </h1>-->
+<!--        <div class="services-list">-->
+
+<!--        </div>-->
+<!--    </div>-->
+
+
+<!--</div>-->
+
+
+<!--<script>-->
+<!--    let tablinks=document.getElementsByClassName('tab-links')-->
+<!--    let tabcontents=document.getElementsByClassName('tab-contents');-->
+
+<!--    function openTab(tabname) {-->
+<!--        for (let tablink of tablinks) {-->
+<!--            tablink.classList.remove("active-link");-->
+<!--        }-->
+<!--        for (let tabcontent of tabcontents) {-->
+<!--            tabcontent.classList.remove("active-tab");-->
+<!--        }-->
+<!--        event.currentTarget.classList.add("active-link");-->
+<!--        document.getElementById(tabname).classList.add("active-tab");-->
+<!--    }-->
+
+<!--</script>-->
+
+<!--</body>-->
+<!--</html>-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <title>Pawan Gupta — Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+          rel="stylesheet">
+
+</head>
+<body>
+
+<!--<div class="float-shapes" aria-hidden="true">-->
+<!--    <div class="shape s1">HELLO1</div>-->
+<!--    <div class="shape s2">hELLO2</div>-->
+<!--    <div class="shape s3">Hello3</div>-->
+<!--</div>-->
+
+<!--<button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>-->
+
+<a href="#home" id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <i class="ri-arrow-up-s-line"></i> </a>
+
+<header class="site-header">
+    <div class="container nav-container">
+        <a class="brand" href="#home">Pawan Gupta</a>
+
+        <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav id="main-nav" class="main-nav" aria-label="Primary">
+            <ul>
+                <li><a href="#home" data-section="home">Home</a></li>
+                <li><a href="#about" data-section="about">About</a></li>
+                <li><a href="#education" data-section="education">Education</a></li>
+                <li><a href="#experience" data-section="experience">Experience</a></li>
+                <li><a href="#projects" data-section="projects">Projects</a></li>
+                <li><a href="#skills" data-section="skills">Skills</a></li>
+                <li><a href="#achievements" data-section="achievements">Achievements</a></li>
+                <li><a href="#contact" data-section="contact">Contact</a></li>
+
+            </ul>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section id="home" class="hero glass section">
+        <div class="container hero-inner">
+            <div class="hero-left">
+                <img src="images/hero.jpeg" alt="Pawan Gupta" class="profile-photo" id="profile-photo">
+            </div>
+
+            <div class="hero-right">
+                <h1 class="hero-title">Hi, I'm <span>Pawan Gupta</span></h1>
+                <p class="hero-sub">B.Tech (Honors) • CSE • MNNIT , Prayagraj</p>
+
+                <p class="typing-line">
+                    <span id="typed-text" aria-live="polite"></span>
+                    <span class="cursor" aria-hidden="true">|</span>
+                </p>
+
+                <div class="hero-cta">
+                    <a class="btn primary" href="#projects">View Projects</a>
+                    <a class="btn outline" href="images/NIT_Allahabad_Resume__36_.pdf" target="_blank" download>
+                        Download Resume <i class="ri-download-2-line"></i>
+                    </a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/Pawanguptapawan" target="_blank" rel="noopener">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <br>
+
+                    <a href="https://www.linkedin.com/in/pawan-gupta-pawan-b03058263/" target="_blank" rel="noopener">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                    <br>
+
+
+                    <a href="https://leetcode.com/u/Rajasthan_local6377/" target="_blank" rel="noopener">
+                        <i class="fas fa-code"></i> LeetCode
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section glass section-animate">
+        <div class="container two-col">
+            <div>
+                <h2>About Me</h2>
+                <p>
+                    I am a B.Tech (Honors) student at MNNIT Allahabad (Prayagraj) pursuing Computer Science &
+                    Engineering.
+                    I build scalable web applications and train practical ML models. I enjoy problem-solving
+                    and end-to-end product development.
+                </p>
+                <ul class="contact-mini">
+                    <li><strong>Email:</strong> <a href="mailto:pawanguptapawan740@gmail.com">pawanguptapawan740@gmail.com</a>
+                    </li>
+                    <li><strong>Phone:</strong> <a href="tel:+917737224653">+91 7737224653</a></li>
+                    <li><strong>Roll No.:</strong> 20223171</li>
+                </ul>
+            </div>
+
+            <div class="quick-stats">
+                <div class="stat">
+                    <div class="num"><i class="ri-graduation-cap-line"></i> 7.92</div>
+                    <div class="lbl">CGPA (2026)</div>
+                </div>
+                <div class="stat">
+                    <div class="num"><i class="ri-code-s-slash-line"></i> 700+</div>
+                    <div class="lbl">Problems Solved</div>
+                </div>
+                <div class="stat">
+                    <div class="num"><i class="ri-medal-line"></i> 99.53%</div>
+                    <div class="lbl">JEE Main</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section timeline-wrap section-animate">
+        <div class="container">
+            <h2>Education & Timeline</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="time">2022 — 2026</div>
+                    <div class="card glass">
+                        <h3>MNNIT Allahabad — B.Tech (Honors), CSE</h3>
+                        <p>CGPA: 7.92</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="time">2021</div>
+                    <div class="card glass">
+                        <h3>Swami Teonram Alok Public School, Kota</h3>
+                        <p>RBSE 12th — 96.7%</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="time">2019</div>
+                    <div class="card glass">
+                        <h3>Swami Vivekanand Children Public School, Jhalawar</h3>
+                        <p>RBSE 10th — 93.33%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section timeline-wrap section-animate">
+        <div class="container">
+            <h2>Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="time">May 2025 — Jul 2025</div>
+                    <div class="card glass">
+                        <h3>ViVaFit — ML Trainee</h3>
+                        <p>
+                            Developed and benchmarked satellite image classification models using Custom CNNs and
+                            ResNet.
+                            Achieved <strong>92% accuracy</strong> on a custom benchmark dataset by implementing data
+                            augmentation
+                            and hyperparameter tuning, contributing to the company's proof-of-concept for automated
+                            land-use analysis.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section section-animate">
+        <div class="container">
+            <h2>Projects</h2>
+
+            <div class="carousel-wrap glass">
+                <button class="carousel-btn prev" aria-label="Previous project">‹</button>
+
+                <div class="carousel" id="carousel">
+                    <article class="proj-card">
+<!--                        <img src="proj1.jpg" alt="Expenso screenshot" class="proj-img">-->
+                        <div class="proj-body">
+                            <h3>Expenso</h3>
+                            <p>A full-stack expense manager helping users track spending and manage group settlements.
+                                Features include real-time dashboards, category-based analytics, and automated reminders
+                                using Inngest.</p>
+                            <p class="tech">Next.js · Inngest · Clerk · Convex · Tailwind · Gemini</p>
+                            <div class="proj-links">
+                                <a class="proj-link" href="https://github.com/Pawanguptapawan/splitr" target="_blank"
+                                   rel="noopener">GitHub</a>
+                                <a class="proj-link live" href="#" target="_blank" rel="noopener">Live Demo <i
+                                        class="ri-external-link-line"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="proj-card">
+<!--                        <img src="proj2.jpg" alt="Talkinia screenshot" class="proj-img">-->
+                        <div class="proj-body">
+                            <h3>TALKINIA</h3>
+                            <p>A high-performance video conferencing platform built with the Stream API. Supports secure
+                                OAuth logins, real-time chat, and screen sharing, deployed on Vercel for global
+                                availability.</p>
+                            <p class="tech">Next.js 14 · Stream · Clerk · Vercel</p>
+                            <div class="proj-links">
+                                <a class="proj-link" href="https://github.com/Pawanguptapawan/TALKINIA_STREAM"
+                                   target="_blank" rel="noopener">GitHub</a>
+                                <a class="proj-link live" href="#" target="_blank" rel="noopener">Live Demo <i
+                                        class="ri-external-link-line"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="proj-card">
+<!--                        <img src="proj3.jpg" alt="Satellite model overview" class="proj-img">-->
+                        <div class="proj-body">
+                            <h3>Satellite Image Classifier</h3>
+                            <p>A deep learning project exploring custom CNN architectures and transfer learning (ResNet)
+                                for satellite image classification. Includes rigorous data augmentation and performance
+                                benchmarking.</p>
+                            <p class="tech">PyTorch · CNN · ResNet · Data Augmentation</p>
+                            <div class="proj-links">
+                                <a class="proj-link" href="#" target="_blank" rel="noopener">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <button class="carousel-btn next" aria-label="Next project">›</button>
+                <div class="carousel-dots" id="carousel-dots" aria-hidden="false"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="skills" class="section glass section-animate">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <span><i class="ri-plant-line sk-icon"></i> Python</span>
+                <span>JavaScript</span><span>C++</span><span>Java (OOP)</span>
+                <span>React / Next.js</span><span>SQL</span><span>Tailwind</span><span>Machine Learning</span>
+                <span>Pandas</span><span>Numpy</span><span>Matplotlib</span><span>Git</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="section section-animate">
+        <div class="container">
+            <h2>Achievements</h2>
+            <ul class="ach-list glass">
+                <li>99.53 percentile — JEE Main (AIR 4278)</li>
+                <li>AIR 1511 — JEE Advanced</li>
+                <li>Top 4% globally on LeetCode (Rating: 1917)</li>
+                <li>700+ algorithmic problems solved (LeetCode & Codeforces)</li>
+                <li>Selected for Accenture interview round</li>
+            </ul>
+        </div>
+    </section>
+
+<!--    <section id="testimonials" class="section section-animate">-->
+<!--        <div class="container">-->
+<!--            <h2>Testimonials</h2>-->
+<!--            <div class="testimonial-grid">-->
+<!--                <blockquote class="card glass">-->
+<!--                    <p>"Pawan is one of the most dedicated students I've mentored. His ability to grasp complex ML-->
+<!--                        concepts and apply them to real-world problems, like he did during his traineeship, is-->
+<!--                        commendable."</p>-->
+<!--                    <footer>-->
+<!--                        <cite>— Mentor Name, ViVaFit</cite>-->
+<!--                    </footer>-->
+<!--                </blockquote>-->
+<!--                <blockquote class="card glass">-->
+<!--                    <p>"Collaborating with Pawan on the Expenso project was a great experience. He has a keen eye for-->
+<!--                        system design and writes clean, scalable code. A true team player."</p>-->
+<!--                    <footer>-->
+<!--                        <cite>— Teammate Name, MNNIT</cite>-->
+<!--                    </footer>-->
+<!--                </blockquote>-->
+<!--            </div>-->
+<!--        </div>-->
+<!--    </section>-->
+
+    <section id="contact" class="section glass section-animate">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>Have a question or want to work together? Feel free to reach out.</p>
+
+            <form id="contact-form" class="contact-form" action="https://formspree.io/f/YOUR_UNIQUE_ID" method="POST">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required
+                           pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn primary">Send Message</button>
+            </form>
+
+            <div class="foot">
+                <p>© <span id="year"></span> Pawan Gupta — Roll No. 20223171</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
